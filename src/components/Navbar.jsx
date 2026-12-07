@@ -27,14 +27,24 @@ export function Navbar() {
 
   useEffect(() => {
     if (!menuOpen) return undefined
+    const mediaQuery = window.matchMedia('(min-width: 768px)')
+    const handleMediaChange = (e) => {
+      if (e.matches) {
+        setOpenForPath(null)
+      }
+    }
     const handleKeyDown = (e) => {
       if (e.key === 'Escape') {
         setOpenForPath(null)
         menuButtonRef.current?.focus()
       }
     }
+    mediaQuery.addEventListener('change', handleMediaChange)
     window.addEventListener('keydown', handleKeyDown)
-    return () => window.removeEventListener('keydown', handleKeyDown)
+    return () => {
+      mediaQuery.removeEventListener('change', handleMediaChange)
+      window.removeEventListener('keydown', handleKeyDown)
+    }
   }, [menuOpen])
 
   const closeMenu = () => setOpenForPath(null)

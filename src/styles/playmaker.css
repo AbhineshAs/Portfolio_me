@@ -267,6 +267,16 @@ html.pm-menu-open .nav_inline-link[aria-current='page']::after {
   color: inherit;
 }
 
+@media (min-width: 768px) {
+  .nav_container {
+    align-items: center;
+  }
+
+  .nav_menu-button {
+    display: none;
+  }
+}
+
 .nav_menu-lines {
   position: relative;
   inline-size: 2rem;
