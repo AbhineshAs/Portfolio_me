@@ -78,14 +78,7 @@ export function ExperiencePage() {
 
       {/* Education + Achievements Summary */}
       <section className="padding-global" style={{ paddingTop: 'var(--pm-section)' }}>
-        <div
-          className="container-large"
-          style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
-            gap: '3.5rem',
-          }}
-        >
+        <div className="container-large responsive-split-grid">
           <div>
             <span className="text-label">Education</span>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>

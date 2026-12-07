@@ -34,13 +34,7 @@ export function AboutPage() {
         <div className="container-large">
           <span className="text-label">Core Skills &amp; Tech Stack</span>
 
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
-              gap: '1.5rem',
-            }}
-          >
+          <div className="responsive-cards-grid">
             {skillGroups.map((group) => (
               <article
                 key={group.code}
@@ -107,13 +101,7 @@ export function AboutPage() {
       <section className="padding-global" style={{ paddingTop: 'var(--pm-section)' }}>
         <div className="container-large">
           <span className="text-label">Key Achievements</span>
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
-              gap: '1.5rem',
-            }}
-          >
+          <div className="responsive-cards-grid">
             {achievements.map((item) => (
               <article
                 key={item.num}

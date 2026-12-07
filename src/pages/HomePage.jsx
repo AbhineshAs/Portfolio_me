@@ -71,17 +71,7 @@ export function HomePage() {
         {/* Playmaker-style editorial showcase window */}
         <div className="container-large hero_showcase">
           <div className="hero-image_frame">
-            <div
-              style={{
-                padding: 'clamp(1.75rem, 4vw, 3.5rem)',
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
-                gap: '2rem',
-                alignItems: 'end',
-                background:
-                  'radial-gradient(circle at 18% 20%, rgba(255, 255, 31, 0.12) 0%, transparent 50%), linear-gradient(135deg, rgba(21, 29, 39, 0.88) 0%, rgba(14, 21, 29, 0.92) 100%)',
-              }}
-            >
+            <div className="hero_showcase-inner">
               <div>
                 <span className="text-label" style={{ marginBottom: '0.75rem' }}>
                   Availability &amp; Previous Role
@@ -99,25 +89,12 @@ export function HomePage() {
                 </p>
               </div>
 
-              <div
-                style={{
-                  display: 'grid',
-                  gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
-                  gap: '1.25rem',
-                }}
-              >
-                <div
-                  style={{
-                    padding: '1.15rem',
-                    border: '1px solid var(--pm-border)',
-                    borderRadius: '0.35rem',
-                    backgroundColor: 'rgba(14, 21, 29, 0.65)',
-                  }}
-                >
+              <div className="hero_stats-grid">
+                <div className="hero_stat-card">
                   <div
                     style={{
                       fontFamily: 'var(--font-display)',
-                      fontSize: '2rem',
+                      fontSize: 'clamp(1.6rem, 3vw, 2rem)',
                       fontWeight: 700,
                       color: 'var(--pm-yellow)',
                     }}
@@ -129,18 +106,11 @@ export function HomePage() {
                   </div>
                 </div>
 
-                <div
-                  style={{
-                    padding: '1.15rem',
-                    border: '1px solid var(--pm-border)',
-                    borderRadius: '0.35rem',
-                    backgroundColor: 'rgba(14, 21, 29, 0.65)',
-                  }}
-                >
+                <div className="hero_stat-card">
                   <div
                     style={{
                       fontFamily: 'var(--font-display)',
-                      fontSize: '2rem',
+                      fontSize: 'clamp(1.6rem, 3vw, 2rem)',
                       fontWeight: 700,
                       color: 'var(--pm-text)',
                     }}

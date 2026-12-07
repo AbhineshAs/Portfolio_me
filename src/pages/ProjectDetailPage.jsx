@@ -101,7 +101,7 @@ export function ProjectDetailPage({ slug }) {
       {/* Visual Showcase */}
       <section className="padding-global">
         <div className="container-large">
-          <div className="hero-image_frame" style={{ aspectRatio: '16 / 9' }}>
+          <div className="hero-image_frame case_showcase-frame">
             <ProjectArtwork
               type={project.artwork}
               accent={project.accent}

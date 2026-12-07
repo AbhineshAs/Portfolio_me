@@ -17,10 +17,12 @@ export function ProjectArtwork({ type, accent = '#ffff1f', title = '' }) {
       <div
         style={{
           display: 'flex',
+          flexWrap: 'wrap',
           justifyContent: 'space-between',
           alignItems: 'center',
+          gap: '0.4rem 0.75rem',
           fontFamily: 'var(--font-mono)',
-          fontSize: '0.7rem',
+          fontSize: 'clamp(0.62rem, 1.4vw, 0.7rem)',
           color: 'rgba(255,255,255,0.55)',
           letterSpacing: '0.06em',
         }}
